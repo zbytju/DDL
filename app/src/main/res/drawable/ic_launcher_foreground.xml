@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer precision chronometer ring (subtle frosted track) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M54,25 A29,29 0 1,1 53.99,25 Z" />
+    <!-- Active urgency arc: teal -> amber -> crimson -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,25 A29,29 0 1,1 27.9,66.6">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="54"
+                android:startY="25"
+                android:endX="28"
+                android:endY="67"
+                android:type="linear">
+                <item android:color="#FF38BDF8" android:offset="0.0" />
+                <item android:color="#FFF59E0B" android:offset="0.55" />
+                <item android:color="#FFFB7185" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Minimalist luxury hourglass / deadline horizon glyph inside -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF8FAFC"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,41 L64,41 L54,54 L64,67 L44,67 L54,54 Z" />
+    <!-- Luminous deadline spark dot -->
+    <path
+        android:fillColor="#FFFB7185"
+        android:pathData="M54,61m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0" />
+</vector>

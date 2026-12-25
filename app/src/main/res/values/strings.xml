@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DDL</string>
+    <string name="widget_focus_hero_label">DDL · 焦点杂志卡 (2×2)</string>
+    <string name="widget_urgent_list_label">DDL · 紧迫清单流 (4×2)</string>
+    <string name="widget_ai_pressure_label">DDL · AI 压力仪表盘 (4×2)</string>
+    <string name="widget_panoramic_wall_label">DDL · 全景日程墙 (4×4)</string>
+    <string name="tile_quick_add_label">极速记 DDL</string>
+</resources>
